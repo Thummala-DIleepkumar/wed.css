@@ -1,0 +1,43 @@
+.con1{
+   /* border: 2px solid red;*/
+    height: 700px;
+    margin: 100px;
+    padding left: 50px;
+    
+.con2{
+    display: inline-block;
+    width: 300px;
+    object-fit: cover;
+    /* border: 2px solid red;*/
+ /*height: 500px;*/
+}
+.con3{
+     display: inline-block;
+     width: 300px;
+     padding: 20px;
+     padding-top: 00px;
+     object-fit: cover;
+     /*border: 2px solid red;*/
+   /* height: 500px;*/
+}
+.con4{
+     display: inline-block;
+     width: 300px;
+     padding: 20px;
+     object-fit: cover;
+     /*border: 2px solid red;*/
+  /*  height: 500px;*/
+}
+.con5{
+     display: inline-block;
+     width: 300px;
+     object-fit: cover;
+   /*  border: 2px solid red;*/
+   /* height: 500px;*/
+}
+img{
+    width: 100%;
+    
+    object-fit: cover;
+    display: inline-block;
+}
